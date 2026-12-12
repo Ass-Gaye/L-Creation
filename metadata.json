@@ -1,0 +1,6 @@
+{
+  "name": "L Creation",
+  "description": "L Creation — Independent Gambian fashion house founded by Lamin Marega in Mandinari, The Gambia. Bespoke tailoring, traditional African outfits, European-style suits, and occasion wear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
